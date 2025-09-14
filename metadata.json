@@ -1,0 +1,7 @@
+{
+  "name": "Raport terenowy - drogi i mosty",
+  "description": "Aplikacja internetowa dla ekspertów terenowych do zgłaszania stanu infrastruktury podczas klęsk żywiołowych. Działa na urządzeniach mobilnych w trudnych warunkach terenowych, obsługuje pracę offline oraz umożliwia rejestrację zdjęć i geolokalizacji.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
